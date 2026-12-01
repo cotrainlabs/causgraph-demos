@@ -1,0 +1,20 @@
+# Credentials and operator profiles
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+.local/
+# Generated dependencies, runtime and infrastructure state
+__pycache__/
+*.pyc
+node_modules/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+!*.example.tfvars
+runtime/
+artifacts/
